@@ -13,7 +13,7 @@ The app addresses the issues mentioned above, empowering users to make good use 
 - Set Timer Duration: Users can input the desired countdown duration in seconds, minutes, or hours. This feature allows users to customize the timer based on their specific needs.
 
 - Start, Pause, stop and Reset: Users can start the countdown timer to initiate the countdown process. They can also pause the timer if they need to take a break or stop it entirely and reset it to its original duration.
-- Visual Display: The countdown timer displays the remaining time in a clear and visually prominent manner. The time might be shown in a digital format (e.g., 00:10:30) or as a simple numeric countdown.
+- User Interface: The countdown timer displays the remaining time in a clear and visually prominent manner. The time is shown in a digital format (e.g., 00:10:30).
 - Sound Alerts: When the countdown reaches zero, the timer triggers a sound alert to notify users that the time has elapsed.
 - Time Format Options: The countdown timer offer users the ability to choose different time formats, 12-hour or 24-hour formats.
 
